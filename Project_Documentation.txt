@@ -1,0 +1,28 @@
+
+PROJECT TITLE: PDF Merger & Splitter
+
+1. AIM
+To develop a Python application to merge multiple PDF files and split PDF documents into individual pages.
+
+2. OBJECTIVES
+- To learn Python file handling.
+- To merge multiple PDF documents.
+- To split PDF documents into separate pages.
+
+3. SOFTWARE REQUIREMENTS
+- Python
+- VS Code
+- pypdf library
+
+4. MODULES USED
+- os module
+- pypdf module
+
+5. FEATURES
+- Merge multiple PDF files.
+- Split PDF files into individual pages.
+- Save merged PDF output.
+- Store split pages in an output folder.
+
+6. CONCLUSION
+The PDF Merger & Splitter successfully merges and splits PDF files using Python.
